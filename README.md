@@ -1,6 +1,6 @@
 # MDView para escritorio
 
-MDView es una app para **leer y editar archivos Markdown (`.md`)** con una presentación cuidada. Funciona sin conexión y trabaja directamente con tus archivos: no los copia ni los sube a ningún servidor.
+MDView es una app para **leer y editar archivos Markdown (`.md`)** con una presentación cuidada. Funciona sin conexión y trabaja directamente con tus archivos. Solo se suben a la nube las notas que tú elijas.
 
 Este repositorio solo contiene los instaladores. El código fuente no es público.
 
@@ -30,6 +30,13 @@ MDView no está distribuida por la App Store, así que la primera vez macOS mues
 
 Solo hace falta la primera vez.
 
+## Actualizar
+
+- **Desde la versión 1.0.15:** en MDView, abre **Ajustes › Escritorio › Buscar actualizaciones**. La app también busca una vez al día y te avisa; puedes apagarlo ahí mismo. Nada se instala sin que lo pidas.
+- **Si tienes la 1.0.5:** descarga la versión nueva una vez, como en la instalación, y reemplaza la app en Aplicaciones. Tus documentos no cambian.
+
+Cada actualización va firmada: MDView rechaza los archivos alterados.
+
 ## Comprobar la descarga (opcional)
 
 Cada versión incluye un archivo `.sha256`. En Terminal:
@@ -43,5 +50,6 @@ El resultado debe coincidir con el contenido del archivo `.sha256` de la versió
 ## Privacidad
 
 - La lectura y la edición funcionan sin conexión.
-- Tus documentos nunca se suben a ningún servidor.
-- Solo se usa internet si eliges iniciar sesión o crear documentos con IA.
+- Tus documentos se quedan en tu equipo. Solo se sube lo que tú elijas guardar en Notas en la Nube.
+- Si usas la IA, se envía lo que escribes para pedirlo y, si pides cambios en un diagrama o una ecuación, también ese contenido. No se envían tus documentos.
+- MDView usa internet para iniciar sesión, la nube, la IA y buscar actualizaciones. Esa búsqueda no envía tus documentos ni datos de tu cuenta.
